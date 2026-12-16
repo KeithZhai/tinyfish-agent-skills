@@ -55,4 +55,4 @@ curl -s https://api.fetch.tinyfish.ai \
 
 Find pages first with the `tinysearch` skill. Key and MCP setup: see that skill's Setup section.
 
-Reference: https://docs.tinyfish.ai/tinyfetch/api/fetch.md
+Every parameter and error code: [references/fetch.md](references/fetch.md). Docs: https://docs.tinyfish.ai/tinyfetch/api/fetch.md

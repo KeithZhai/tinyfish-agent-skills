@@ -53,4 +53,4 @@ Snippets are short. Before you state a fact, a number or a quote, read the page:
 
 Create a key at https://agent.tinyfish.ai/api-keys and set `TINYFISH_API_KEY` in the agent's environment. In an MCP host (Claude Code, Cursor, Codex), the hosted server `https://agent.tinyfish.ai/mcp` gives the same tools with OAuth sign-in instead of a key.
 
-Reference: https://docs.tinyfish.ai/tinysearch/api/search.md
+Every parameter, the filter rules and the response fields: [references/search.md](references/search.md). Docs: https://docs.tinyfish.ai/tinysearch/api/search.md
