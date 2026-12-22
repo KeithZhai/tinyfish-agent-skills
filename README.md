@@ -38,7 +38,7 @@ Or copy a folder from `skills/` into your agent's skills directory (for Claude C
 
 ## Client identification header
 
-Code examples send `X-TF-Client-Name`, a fixed string that names the integration. Replace `agent-skills` with your app's name. It holds no user data (no query, URL or key) and is optional: a request without it is served normally. TinyFish uses it to tell one integration's traffic from another's, for example when you ask for help.
+Code examples send `X-TF-Client-Name`, a fixed string that names the integration. Replace `agent-skills` with your app's name. It holds no user data (no query, URL or key). TinyFish's public API docs do not require it, and TinyFish uses it to tell one integration's traffic from another's.
 
 ## License
 
