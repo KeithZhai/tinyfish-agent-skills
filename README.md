@@ -36,7 +36,9 @@ Or copy a folder from `skills/` into your agent's skills directory (for Claude C
 - MCP server: https://github.com/tinyfish-io/tinyfish-mcp-server
 - Framework packages (LangChain, LlamaIndex, Pydantic AI, Google ADK, Vercel AI SDK, Mastra, n8n, Dify): https://github.com/tinyfish-io/tinyfish-web-agent-integrations
 
-Code examples send `X-TF-Client-Name`. Replace `agent-skills` with your app's name.
+## Client identification header
+
+Code examples send `X-TF-Client-Name`, a fixed string that names the integration. Replace `agent-skills` with your app's name. It holds no user data (no query, URL or key) and is optional: a request without it is served normally. TinyFish uses it to tell one integration's traffic from another's, for example when you ask for help.
 
 ## License
 
